@@ -1,0 +1,30 @@
+{
+  "name": "onair-statusline",
+  "owner": {
+    "name": "Ryan Welcher",
+    "email": "me@ryanwelcher.com"
+  },
+  "metadata": {
+    "description": "On-Air Status Line — hide your Claude Code status line while screen recording or sharing.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "onair-statusline",
+      "description": "Wraps your existing Claude Code status line and hides it entirely while you're screen recording or sharing, so cost and other private details never end up on camera. Fully reversible.",
+      "source": "./",
+      "version": "0.1.0",
+      "author": {
+        "name": "Ryan Welcher",
+        "email": "me@ryanwelcher.com"
+      },
+      "homepage": "https://github.com/ryanwelcher/onair-statusline",
+      "license": "GPL-2.0-only",
+      "keywords": ["statusline", "privacy", "screen-recording", "streaming", "obs", "screen-studio"],
+      "skills": [
+        "./skills/onair-setup",
+        "./skills/onair-remove"
+      ]
+    }
+  ]
+}
